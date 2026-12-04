@@ -186,7 +186,7 @@ class RPNCalculator:
                 stack.append(float(token.value))
                 continue
 
-            if len(stack) < 2
+            if len(stack) < 0:
                 raise ParseError("Недостаточно операндов для операции")
 
             right = stack.pop()
